@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartQueue — Official Counter Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="logo"><strong>SmartQueue</strong> <span>Official Counter Panel</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Book Token</a>
+        <a href="queue.html">Live Queue</a>
+        <a href="admin.html" class="active">Official Counter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="grid-3">
+      <div class="box"><h3>Total Tokens Today</h3><h1>24</h1></div>
+      <div class="box"><h3>Completed</h3><h1 class="green-text">15</h1></div>
+      <div class="box"><h3>Pending in Queue</h3><h1>09</h1></div>
+    </section>
+
+    <section class="box highlight-box">
+      <span class="badge">Active Counter #03</span>
+      <h2>Currently Serving: #SQ-101 (Rahul Verma — Education Loan)</h2>
+      <div class="btn-row">
+        <button type="button" class="btn-primary">✔ Complete & Call Next (#SQ-102)</button>
+        <button type="button" class="btn-outline">Skip Token</button>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Master Schedule & Holiday Setup (For AI Auto-Booking)</h2>
+      <div class="grid-3">
+        <div><label>Working Hours</label><input type="text" class="input" value="10:00 AM - 05:00 PM" /></div>
+        <div><label>Lunch Break</label><input type="text" class="input" value="01:00 PM - 02:00 PM" /></div>
+        <div><label>Blocked Meeting / Holiday</label><input type="date" class="input" /></div>
+      </div>
+
+      <div class="lock-row">
+        <span class="status-red">🔒 AI Locked: 01:00 PM - 02:00 PM (Lunch)</span>
+        <span class="status-red">🔒 AI Locked: 03:30 PM - 04:00 PM (Staff Meeting)</span>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Upcoming AI-Assigned Tokens</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th>Citizen Name</th>
+              <th>Issue</th>
+              <th>Priority</th>
+              <th>Slot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>#SQ-102</td><td>Priya Nair</td><td>KYC Update</td><td><span class="status-grey">Regular</span></td><td>10:15 AM</td></tr>
+            <tr><td>#SQ-103</td><td>Mohan Lal</td><td>Pension Query</td><td><span class="status-amber">Senior Citizen</span></td><td>10:15 AM</td></tr>
+            <tr><td>#SQ-104</td><td>Rakesh Saini</td><td>Education Loan</td><td><span class="status-grey">Regular</span></td><td>10:30 AM</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">SmartQueue Project — Built by Rakesh & Soham (HTML5 & CSS3)</footer>
+</body>
+</html>

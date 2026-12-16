@@ -1,0 +1,243 @@
+/* 1. Base Variables & Reset */
+:root {
+  --primary: #1e3a8a;
+  --light: #eff6ff;
+  --green: #059669;
+  --bg: #f8fafc;
+  --border: #cbd5e1;
+  --text: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* 2. Navbar & Hero */
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo strong { color: var(--primary); font-size: 20px; }
+.logo span { font-size: 13px; color: #64748b; margin-left: 6px; }
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.nav-links a.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.hero {
+  background: var(--primary);
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.hero h1 { font-size: 26px; margin-bottom: 8px; }
+
+/* 3. Boxes & Grids */
+.box {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 18px;
+}
+
+.highlight-box { background: var(--light); border-color: #93c5fd; }
+.notice-box { background: #fefce8; border-color: #fde047; font-size: 14px; }
+
+.badge {
+  display: inline-block;
+  background: var(--light);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin-bottom: 6px;
+}
+
+h2 { font-size: 18px; margin-bottom: 12px; }
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+
+/* 4. Interactive Cards, Slots & Pills */
+.select-card input, .slot-card input, .pill input { display: none; }
+
+.card-inner, .slot-card span {
+  display: block;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  cursor: pointer;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.card-inner:hover, .slot-card span:hover {
+  border-color: #60a5fa;
+  transform: translateY(-2px);
+}
+
+.select-card input:checked + .card-inner,
+.slot-card input:checked + span {
+  border-color: var(--primary);
+  background: var(--light);
+}
+
+.slot-card.disabled span {
+  background: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.tag-row, .lock-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+.pill span {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pill input:checked + span { background: var(--primary); color: #ffffff; }
+
+/* 5. Inputs, Buttons & Token Pass */
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.btn-primary, .btn-outline {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary { background: var(--primary); color: #ffffff; border: none; }
+.btn-outline { background: #ffffff; color: var(--primary); border: 1px solid var(--primary); }
+.btn-row { display: flex; gap: 10px; margin-top: 10px; }
+
+.token-pass {
+  margin-top: 16px;
+  padding: 16px;
+  border: 2px dashed var(--green);
+  border-radius: 8px;
+  background: #ecfdf5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.doc-list { margin-left: 18px; font-size: 14px; }
+.green-text { color: var(--green); font-weight: bold; }
+
+/* 6. FAQ Accordion & Live Pulse */
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+
+.faq-item summary { font-weight: bold; cursor: pointer; }
+.faq-item p { margin-top: 6px; font-size: 14px; color: #334155; }
+
+.live-dot {
+  color: var(--green);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* 7. Tables & Status Badges */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.active-row { background: #ecfdf5; }
+
+.status-green, .status-amber, .status-grey, .status-red {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.status-green { background: #d1fae5; color: #065f46; }
+.status-amber { background: #fef3c7; color: #92400e; }
+.status-grey  { background: #e2e8f0; color: #334155; }
+.status-red   { background: #fee2e2; color: #991b1b; }
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 24px;
+}
+
+/* 8. Responsive & Print Media Queries */
+@media (max-width: 700px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+}
+
+@media print {
+  .navbar, .hero, .footer, .btn-primary { display: none; }
+}

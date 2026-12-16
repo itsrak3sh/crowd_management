@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartQueue — Live Queue Status</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="logo"><strong>SmartQueue</strong> <span>Crowd & Slot Portal</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Book Token</a>
+        <a href="queue.html" class="active">Live Queue</a>
+        <a href="admin.html">Official Counter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="box highlight-box">
+      <span class="badge"><span class="live-dot">●</span> Live Counter #03 Status</span>
+      <h1>Now Serving: Token #SQ-101</h1>
+      <p>Your Token: <strong>#SQ-104</strong> • 3 people ahead of you • Estimated Turn: <strong>10:30 AM</strong></p>
+    </section>
+
+    <section class="box notice-box">
+      <strong>⚡ AI Auto-Reallocation Active:</strong> If any booked visitor cancels their slot, the seat automatically shifts to the next waiting token.
+    </section>
+
+    <section class="box">
+      <h2>Current Queue Sequence</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Token No.</th>
+              <th>Service / Purpose</th>
+              <th>Slot Time</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="active-row">
+              <td><strong>#SQ-101</strong></td>
+              <td>Education Loan Document Check</td>
+              <td>10:00 AM</td>
+              <td><span class="status-green">Serving Now</span></td>
+            </tr>
+            <tr>
+              <td>#SQ-102</td>
+              <td>Account KYC Update</td>
+              <td>10:15 AM</td>
+              <td><span class="status-amber">Up Next</span></td>
+            </tr>
+            <tr>
+              <td>#SQ-103</td>
+              <td>Senior Citizen Pension Query</td>
+              <td>10:15 AM</td>
+              <td><span class="status-grey">Waiting</span></td>
+            </tr>
+            <tr>
+              <td><strong>#SQ-104 (You)</strong></td>
+              <td>Education Loan Inquiry</td>
+              <td>10:30 AM</td>
+              <td><span class="status-grey">Waiting</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">SmartQueue Project — Built by Rakesh & Soham (HTML5 & CSS3)</footer>
+</body>
+</html>

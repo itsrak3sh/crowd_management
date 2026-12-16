@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartQueue — Book Digital Token</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="logo"><strong>SmartQueue</strong> <span>Crowd & Slot Portal</span></div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Book Token</a>
+        <a href="queue.html">Live Queue</a>
+        <a href="admin.html">Official Counter</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Skip Long Queues. Book Your Turn Online.</h1>
+      <p>Select department, choose locality, describe your issue, and get an AI-assigned time slot.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Step 1: Department -->
+    <section class="box">
+      <span class="badge">Step 1</span>
+      <h2>Select Department</h2>
+      <div class="grid-3">
+        <label class="select-card">
+          <input type="radio" name="dept" checked />
+          <div class="card-inner"><h3>🏥 Hospital OPD</h3><p>Doctors & Diagnostics</p></div>
+        </label>
+        <label class="select-card">
+          <input type="radio" name="dept" />
+          <div class="card-inner"><h3>🏦 Public / Private Bank</h3><p>Education Loan & KYC</p></div>
+        </label>
+        <label class="select-card">
+          <input type="radio" name="dept" />
+          <div class="card-inner"><h3>🏛️ Govt / RTO / Tehsil</h3><p>Certificates & Licenses</p></div>
+        </label>
+      </div>
+    </section>
+
+    <!-- Step 2: Locality -->
+    <section class="box">
+      <span class="badge">Step 2</span>
+      <h2>Select Locality / Branch</h2>
+      <div class="grid-2">
+        <input type="text" class="input" placeholder="Enter Area or Pincode (e.g., HSR Layout, 560102)" />
+        <button type="button" class="btn-outline">📍 Use My Live Location</button>
+      </div>
+    </section>
+
+    <!-- Step 3: Issue -->
+    <section class="box">
+      <span class="badge">Step 3</span>
+      <h2>Describe Your Issue</h2>
+      <div class="tag-row">
+        <label class="pill"><input type="radio" name="issue" checked /><span>Education Loan Inquiry</span></label>
+        <label class="pill"><input type="radio" name="issue" /><span>General OPD Checkup</span></label>
+        <label class="pill"><input type="radio" name="issue" /><span>License / Certificate</span></label>
+      </div>
+      <textarea class="input" rows="2" placeholder="Write your problem in short..."></textarea>
+    </section>
+
+    <!-- Step 4: AI Officer Match -->
+    <section class="box highlight-box">
+      <span class="badge">Step 4 — AI Match</span>
+      <h2>Recommended Officer & Required Documents</h2>
+      <div class="grid-2">
+        <div>
+          <p><strong>Assigned Officer:</strong> Mr. R. K. Sharma (Loan Officer)</p>
+          <p><strong>Counter No:</strong> Counter #03 | <span class="green-text">● On Duty Today</span></p>
+        </div>
+        <div>
+          <p><strong>Carry Documents:</strong></p>
+          <ul class="doc-list">
+            <li>✔ 12-Digit Govt ID Card & Passport Photo</li>
+            <li>✔ College Admission Letter & Fee Structure</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 5: Free Time Slots -->
+    <section class="box">
+      <span class="badge">Step 5</span>
+      <h2>Choose Available 15-Min Slot</h2>
+      <div class="grid-4">
+        <label class="slot-card"><input type="radio" name="slot" checked /><span>10:30 AM<br><small>Available</small></span></label>
+        <label class="slot-card"><input type="radio" name="slot" /><span>10:45 AM<br><small>1 Seat Left</small></span></label>
+        <label class="slot-card disabled"><input type="radio" name="slot" disabled /><span>11:00 AM<br><small>Booked</small></span></label>
+        <label class="slot-card"><input type="radio" name="slot" /><span>11:15 AM<br><small>Available</small></span></label>
+      </div>
+    </section>
+
+    <!-- Step 6: Verification & Digital Token Pass -->
+    <section class="box">
+      <span class="badge">Step 6</span>
+      <h2>Citizen Details & Digital Token Pass</h2>
+      <div class="grid-3">
+        <input type="text" class="input" placeholder="Full Name" />
+        <input type="tel" class="input" placeholder="Mobile Number" />
+        <input type="text" class="input" placeholder="12-Digit Govt ID Number" />
+      </div>
+
+      <div class="token-pass">
+        <div>
+          <span class="green-text">✔ SLOT CONFIRMED BY AI SCHEDULER</span>
+          <h3>Token Number: #SQ-104</h3>
+          <p>Counter #03 • Slot: 10:30 AM • Est. Wait: 10 Mins</p>
+        </div>
+        <a href="queue.html" class="btn-primary">Track Live Queue →</a>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="box">
+      <h2>How SmartQueue Works</h2>
+      <div class="grid-4">
+        <div><strong>1. Pick Sector</strong><p>Choose Bank, Hospital, or Office</p></div>
+        <div><strong>2. Describe Issue</strong><p>AI matches the right officer</p></div>
+        <div><strong>3. Pick Free Slot</strong><p>Avoids holidays & lunch hours</p></div>
+        <div><strong>4. Visit on Turn</strong><p>Show Digital Token #SQ-104</p></div>
+      </div>
+    </section>
+
+    <!-- Pure-CSS FAQ Accordion -->
+    <section class="box">
+      <h2>Frequently Asked Questions</h2>
+      <details class="faq-item" open>
+        <summary>How does AI assign my time slot?</summary>
+        <p>The AI checks the officer's working hours, lunch break, and meetings, then assigns the earliest free 15-minute slot.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens if someone cancels their booking?</summary>
+        <p>Cancelled seats are automatically freed and reassigned to the next waiting visitor in the queue.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I print or save my Digital Token Pass?</summary>
+        <p>Yes, press Ctrl+P (or Cmd+P) anytime to save a clean receipt of your token pass without page clutter.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="footer">SmartQueue Project — Built by Rakesh & Soham (HTML5 & CSS3)</footer>
+</body>
+</html>
